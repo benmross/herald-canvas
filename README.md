@@ -79,3 +79,5 @@ when the login service stops. Cookies and the browser profile stay in
 `canvas.auth_dir` with private permissions. Nothing records screenshots or
 keystrokes. How long your school's sessions and Duo trust last is up to your
 school; keepalive cannot promise they never expire.
+
+MIT licensed, see [`LICENSE`](LICENSE).
